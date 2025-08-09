@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 시뮬레이터용 간단 프레임 스타일 */
+.phone-frame {
+    width: 360px;   /* 모바일 프레임 느낌 */
+    height: 640px;
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #f8fafc;
+}
